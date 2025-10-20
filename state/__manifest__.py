@@ -1,0 +1,6 @@
+{
+    'name': 'State',
+    'depends': [
+        'base'
+    ]
+}
