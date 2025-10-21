@@ -1,5 +1,5 @@
 {
-    'name': 'State',
+    'name': 'lola',
     'depends': [
         'base'
     ]
